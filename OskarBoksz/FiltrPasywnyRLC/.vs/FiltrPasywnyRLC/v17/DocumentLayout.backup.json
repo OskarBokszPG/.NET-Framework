@@ -1,0 +1,193 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EC20900F-E97A-4C94-AF0F-E591F08202C9}|FiltrPasywnyRLC\\FiltrPasywnyRLC.csproj|d:\\visual_studio_projects\\wpf\\oskarboksz\\filtrpasywnyrlc\\filtrpasywnyrlc\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC20900F-E97A-4C94-AF0F-E591F08202C9}|FiltrPasywnyRLC\\FiltrPasywnyRLC.csproj|solutionrelative:filtrpasywnyrlc\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC20900F-E97A-4C94-AF0F-E591F08202C9}|FiltrPasywnyRLC\\FiltrPasywnyRLC.csproj|D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\filtrpasywnyrlc\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EC20900F-E97A-4C94-AF0F-E591F08202C9}|FiltrPasywnyRLC\\FiltrPasywnyRLC.csproj|solutionrelative:filtrpasywnyrlc\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC20900F-E97A-4C94-AF0F-E591F08202C9}|FiltrPasywnyRLC\\FiltrPasywnyRLC.csproj|d:\\visual_studio_projects\\wpf\\oskarboksz\\filtrpasywnyrlc\\filtrpasywnyrlc\\about.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC20900F-E97A-4C94-AF0F-E591F08202C9}|FiltrPasywnyRLC\\FiltrPasywnyRLC.csproj|solutionrelative:filtrpasywnyrlc\\about.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC20900F-E97A-4C94-AF0F-E591F08202C9}|FiltrPasywnyRLC\\FiltrPasywnyRLC.csproj|d:\\visual_studio_projects\\wpf\\oskarboksz\\filtrpasywnyrlc\\filtrpasywnyrlc\\about.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EC20900F-E97A-4C94-AF0F-E591F08202C9}|FiltrPasywnyRLC\\FiltrPasywnyRLC.csproj|solutionrelative:filtrpasywnyrlc\\about.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC20900F-E97A-4C94-AF0F-E591F08202C9}|FiltrPasywnyRLC\\FiltrPasywnyRLC.csproj|d:\\visual_studio_projects\\wpf\\oskarboksz\\filtrpasywnyrlc\\filtrpasywnyrlc\\paramwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{EC20900F-E97A-4C94-AF0F-E591F08202C9}|FiltrPasywnyRLC\\FiltrPasywnyRLC.csproj|solutionrelative:filtrpasywnyrlc\\paramwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC20900F-E97A-4C94-AF0F-E591F08202C9}|FiltrPasywnyRLC\\FiltrPasywnyRLC.csproj|d:\\visual_studio_projects\\wpf\\oskarboksz\\filtrpasywnyrlc\\filtrpasywnyrlc\\paramwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC20900F-E97A-4C94-AF0F-E591F08202C9}|FiltrPasywnyRLC\\FiltrPasywnyRLC.csproj|solutionrelative:filtrpasywnyrlc\\paramwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC20900F-E97A-4C94-AF0F-E591F08202C9}|FiltrPasywnyRLC\\FiltrPasywnyRLC.csproj|D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\filtrpasywnyrlc\\filtergrapher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC20900F-E97A-4C94-AF0F-E591F08202C9}|FiltrPasywnyRLC\\FiltrPasywnyRLC.csproj|solutionrelative:filtrpasywnyrlc\\filtergrapher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC20900F-E97A-4C94-AF0F-E591F08202C9}|FiltrPasywnyRLC\\FiltrPasywnyRLC.csproj|D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\filtrpasywnyrlc\\filterparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC20900F-E97A-4C94-AF0F-E591F08202C9}|FiltrPasywnyRLC\\FiltrPasywnyRLC.csproj|solutionrelative:filtrpasywnyrlc\\filterparams.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC20900F-E97A-4C94-AF0F-E591F08202C9}|FiltrPasywnyRLC\\FiltrPasywnyRLC.csproj|D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\filtrpasywnyrlc\\filterresults.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC20900F-E97A-4C94-AF0F-E591F08202C9}|FiltrPasywnyRLC\\FiltrPasywnyRLC.csproj|solutionrelative:filtrpasywnyrlc\\filterresults.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "About.xaml.cs",
+              "DocumentMoniker": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\FiltrPasywnyRLC\\About.xaml.cs",
+              "RelativeDocumentMoniker": "FiltrPasywnyRLC\\About.xaml.cs",
+              "ToolTip": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\FiltrPasywnyRLC\\About.xaml.cs",
+              "RelativeToolTip": "FiltrPasywnyRLC\\About.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T08:44:00.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "About.xaml",
+              "DocumentMoniker": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\FiltrPasywnyRLC\\About.xaml",
+              "RelativeDocumentMoniker": "FiltrPasywnyRLC\\About.xaml",
+              "ToolTip": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\FiltrPasywnyRLC\\About.xaml",
+              "RelativeToolTip": "FiltrPasywnyRLC\\About.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-08T08:37:55.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ParamWindow.xaml.cs",
+              "DocumentMoniker": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\FiltrPasywnyRLC\\ParamWindow.xaml.cs",
+              "RelativeDocumentMoniker": "FiltrPasywnyRLC\\ParamWindow.xaml.cs",
+              "ToolTip": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\FiltrPasywnyRLC\\ParamWindow.xaml.cs",
+              "RelativeToolTip": "FiltrPasywnyRLC\\ParamWindow.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAewCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T07:46:54.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ParamWindow.xaml",
+              "DocumentMoniker": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\FiltrPasywnyRLC\\ParamWindow.xaml",
+              "RelativeDocumentMoniker": "FiltrPasywnyRLC\\ParamWindow.xaml",
+              "ToolTip": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\FiltrPasywnyRLC\\ParamWindow.xaml",
+              "RelativeToolTip": "FiltrPasywnyRLC\\ParamWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-08T07:19:42.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FilterGrapher.cs",
+              "DocumentMoniker": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\FiltrPasywnyRLC\\FilterGrapher.cs",
+              "RelativeDocumentMoniker": "FiltrPasywnyRLC\\FilterGrapher.cs",
+              "ToolTip": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\FiltrPasywnyRLC\\FilterGrapher.cs",
+              "RelativeToolTip": "FiltrPasywnyRLC\\FilterGrapher.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAqwGIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T07:52:07.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FilterResults.cs",
+              "DocumentMoniker": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\FiltrPasywnyRLC\\FilterResults.cs",
+              "RelativeDocumentMoniker": "FiltrPasywnyRLC\\FilterResults.cs",
+              "ToolTip": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\FiltrPasywnyRLC\\FilterResults.cs",
+              "RelativeToolTip": "FiltrPasywnyRLC\\FilterResults.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T09:20:40.713Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FilterParams.cs",
+              "DocumentMoniker": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\FiltrPasywnyRLC\\FilterParams.cs",
+              "RelativeDocumentMoniker": "FiltrPasywnyRLC\\FilterParams.cs",
+              "ToolTip": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\FiltrPasywnyRLC\\FilterParams.cs",
+              "RelativeToolTip": "FiltrPasywnyRLC\\FilterParams.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T08:57:38.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\FiltrPasywnyRLC\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "FiltrPasywnyRLC\\MainWindow.xaml",
+              "ToolTip": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\FiltrPasywnyRLC\\MainWindow.xaml",
+              "RelativeToolTip": "FiltrPasywnyRLC\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-25T07:09:22.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\FiltrPasywnyRLC\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "FiltrPasywnyRLC\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\FiltrPasywnyRLC\\FiltrPasywnyRLC\\MainWindow.xaml.cs",
+              "RelativeToolTip": "FiltrPasywnyRLC\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAcBAAAAAAAAAAAAAJUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-25T07:09:20.945Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

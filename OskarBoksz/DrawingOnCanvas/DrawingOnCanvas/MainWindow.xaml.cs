@@ -1,0 +1,62 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Windows;
+using System.Windows.Controls;
+using System.Windows.Data;
+using System.Windows.Documents;
+using System.Windows.Input;
+using System.Windows.Media;
+using System.Windows.Media.Imaging;
+using System.Windows.Navigation;
+using System.Windows.Shapes;
+
+namespace DrawingOnCanvas
+{
+    /// <summary>
+    /// Interaction logic for MainWindow.xaml
+    /// </summary>
+    public partial class MainWindow : Window
+    {
+        public MainWindow()
+        {
+            InitializeComponent();
+        }
+
+        private void canvas1_MouseLeftButtonDown(object sender, MouseButtonEventArgs e)
+        {
+            Point mouseLocation = e.GetPosition(this.canvas1);
+            Square mySquare = new Square(100);
+            if (mySquare is IDraw)
+            {
+                IDraw drawSquare = mySquare;
+                drawSquare.SetLocation((int)mouseLocation.X, (int)mouseLocation.Y);
+                drawSquare.Draw(canvas1);
+            }
+            if(mySquare is IColor)
+            {
+                IColor colorSquare = mySquare;
+                colorSquare.SetColor(Colors.Magenta);
+            }
+        }
+
+        private void canvas1_MouseRightButtonDown(object sender, MouseButtonEventArgs e)
+        {
+            Point mouseLocation = e.GetPosition(this.canvas1);
+            Circle myCircle = new Circle(100);
+            if (myCircle is IDraw)
+            {
+                IDraw drawSquare = myCircle;
+                drawSquare.SetLocation((int)mouseLocation.X, (int)mouseLocation.Y);
+                drawSquare.Draw(canvas1);
+            }
+            if (myCircle is IColor)
+            {
+                IColor colorSquare = myCircle;
+                colorSquare.SetColor(Colors.SaddleBrown);
+            }
+        }
+    }
+}

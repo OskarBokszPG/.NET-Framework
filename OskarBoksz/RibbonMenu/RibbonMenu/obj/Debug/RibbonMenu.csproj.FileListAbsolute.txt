@@ -1,0 +1,16 @@
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\RibbonMenu\RibbonMenu\bin\Debug\RibbonMenu.exe.config
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\RibbonMenu\RibbonMenu\bin\Debug\RibbonMenu.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\RibbonMenu\RibbonMenu\bin\Debug\RibbonMenu.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\RibbonMenu\RibbonMenu\obj\Debug\RibbonMenu.csproj.AssemblyReference.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\RibbonMenu\RibbonMenu\obj\Debug\MainWindow.g.cs
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\RibbonMenu\RibbonMenu\obj\Debug\App.g.cs
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\RibbonMenu\RibbonMenu\obj\Debug\RibbonMenu_MarkupCompile.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\RibbonMenu\RibbonMenu\obj\Debug\RibbonMenu_MarkupCompile.lref
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\RibbonMenu\RibbonMenu\obj\Debug\MainWindow.baml
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\RibbonMenu\RibbonMenu\obj\Debug\RibbonMenu.g.resources
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\RibbonMenu\RibbonMenu\obj\Debug\RibbonMenu.Properties.Resources.resources
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\RibbonMenu\RibbonMenu\obj\Debug\RibbonMenu.csproj.GenerateResource.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\RibbonMenu\RibbonMenu\obj\Debug\RibbonMenu.csproj.CoreCompileInputs.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\RibbonMenu\RibbonMenu\obj\Debug\RibbonMenu.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\RibbonMenu\RibbonMenu\obj\Debug\RibbonMenu.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\RibbonMenu\RibbonMenu\obj\Debug\RibbonMenu.exe.config

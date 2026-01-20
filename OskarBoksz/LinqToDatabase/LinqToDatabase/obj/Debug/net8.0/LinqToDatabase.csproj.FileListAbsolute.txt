@@ -1,0 +1,14 @@
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\LinqToDatabase\LinqToDatabase\bin\Debug\net8.0\LinqToDatabase.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\LinqToDatabase\LinqToDatabase\bin\Debug\net8.0\LinqToDatabase.deps.json
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\LinqToDatabase\LinqToDatabase\bin\Debug\net8.0\LinqToDatabase.runtimeconfig.json
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\LinqToDatabase\LinqToDatabase\bin\Debug\net8.0\LinqToDatabase.dll
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\LinqToDatabase\LinqToDatabase\bin\Debug\net8.0\LinqToDatabase.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\LinqToDatabase\LinqToDatabase\obj\Debug\net8.0\LinqToDatabase.GeneratedMSBuildEditorConfig.editorconfig
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\LinqToDatabase\LinqToDatabase\obj\Debug\net8.0\LinqToDatabase.AssemblyInfoInputs.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\LinqToDatabase\LinqToDatabase\obj\Debug\net8.0\LinqToDatabase.AssemblyInfo.cs
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\LinqToDatabase\LinqToDatabase\obj\Debug\net8.0\LinqToDatabase.csproj.CoreCompileInputs.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\LinqToDatabase\LinqToDatabase\obj\Debug\net8.0\LinqToDatabase.dll
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\LinqToDatabase\LinqToDatabase\obj\Debug\net8.0\refint\LinqToDatabase.dll
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\LinqToDatabase\LinqToDatabase\obj\Debug\net8.0\LinqToDatabase.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\LinqToDatabase\LinqToDatabase\obj\Debug\net8.0\LinqToDatabase.genruntimeconfig.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\LinqToDatabase\LinqToDatabase\obj\Debug\net8.0\ref\LinqToDatabase.dll

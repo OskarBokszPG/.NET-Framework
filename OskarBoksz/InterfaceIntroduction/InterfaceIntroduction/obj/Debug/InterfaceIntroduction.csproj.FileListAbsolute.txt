@@ -1,0 +1,8 @@
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\InterfaceIntroduction\InterfaceIntroduction\bin\Debug\InterfaceIntroduction.exe.config
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\InterfaceIntroduction\InterfaceIntroduction\bin\Debug\InterfaceIntroduction.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\InterfaceIntroduction\InterfaceIntroduction\bin\Debug\InterfaceIntroduction.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\InterfaceIntroduction\InterfaceIntroduction\obj\Debug\InterfaceIntroduction.csproj.AssemblyReference.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\InterfaceIntroduction\InterfaceIntroduction\obj\Debug\InterfaceIntroduction.csproj.CoreCompileInputs.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\InterfaceIntroduction\InterfaceIntroduction\obj\Debug\InterfaceIntroduction.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\InterfaceIntroduction\InterfaceIntroduction\obj\Debug\InterfaceIntroduction.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\InterfaceIntroduction\InterfaceIntroduction\obj\Debug\InterfaceIntroduction.exe.config

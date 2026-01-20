@@ -1,0 +1,16 @@
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DrawingOnCanvas\DrawingOnCanvas\obj\Debug\DrawingOnCanvas.csproj.AssemblyReference.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DrawingOnCanvas\DrawingOnCanvas\obj\Debug\App.g.cs
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DrawingOnCanvas\DrawingOnCanvas\obj\Debug\DrawingOnCanvas_MarkupCompile.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DrawingOnCanvas\DrawingOnCanvas\bin\Debug\DrawingOnCanvas.exe.config
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DrawingOnCanvas\DrawingOnCanvas\bin\Debug\DrawingOnCanvas.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DrawingOnCanvas\DrawingOnCanvas\bin\Debug\DrawingOnCanvas.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DrawingOnCanvas\DrawingOnCanvas\obj\Debug\MainWindow.g.cs
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DrawingOnCanvas\DrawingOnCanvas\obj\Debug\DrawingOnCanvas_MarkupCompile.lref
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DrawingOnCanvas\DrawingOnCanvas\obj\Debug\MainWindow.baml
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DrawingOnCanvas\DrawingOnCanvas\obj\Debug\DrawingOnCanvas.g.resources
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DrawingOnCanvas\DrawingOnCanvas\obj\Debug\DrawingOnCanvas.Properties.Resources.resources
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DrawingOnCanvas\DrawingOnCanvas\obj\Debug\DrawingOnCanvas.csproj.GenerateResource.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DrawingOnCanvas\DrawingOnCanvas\obj\Debug\DrawingOnCanvas.csproj.CoreCompileInputs.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DrawingOnCanvas\DrawingOnCanvas\obj\Debug\DrawingOnCanvas.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DrawingOnCanvas\DrawingOnCanvas\obj\Debug\DrawingOnCanvas.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DrawingOnCanvas\DrawingOnCanvas\obj\Debug\DrawingOnCanvas.exe.config

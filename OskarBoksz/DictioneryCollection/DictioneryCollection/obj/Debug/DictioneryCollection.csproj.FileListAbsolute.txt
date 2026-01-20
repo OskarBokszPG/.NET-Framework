@@ -1,0 +1,8 @@
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DictioneryCollection\DictioneryCollection\bin\Debug\DictioneryCollection.exe.config
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DictioneryCollection\DictioneryCollection\bin\Debug\DictioneryCollection.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DictioneryCollection\DictioneryCollection\bin\Debug\DictioneryCollection.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DictioneryCollection\DictioneryCollection\obj\Debug\DictioneryCollection.csproj.AssemblyReference.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DictioneryCollection\DictioneryCollection\obj\Debug\DictioneryCollection.csproj.CoreCompileInputs.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DictioneryCollection\DictioneryCollection\obj\Debug\DictioneryCollection.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DictioneryCollection\DictioneryCollection\obj\Debug\DictioneryCollection.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\DictioneryCollection\DictioneryCollection\obj\Debug\DictioneryCollection.exe.config

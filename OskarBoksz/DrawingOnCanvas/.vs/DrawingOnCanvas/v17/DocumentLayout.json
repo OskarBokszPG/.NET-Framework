@@ -1,0 +1,147 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\DrawingOnCanvas\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AAA43FB3-AD93-4B08-BCF5-602012E24D7B}|DrawingOnCanvas\\DrawingOnCanvas.csproj|D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\DrawingOnCanvas\\drawingoncanvas\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAA43FB3-AD93-4B08-BCF5-602012E24D7B}|DrawingOnCanvas\\DrawingOnCanvas.csproj|solutionrelative:drawingoncanvas\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAA43FB3-AD93-4B08-BCF5-602012E24D7B}|DrawingOnCanvas\\DrawingOnCanvas.csproj|D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\DrawingOnCanvas\\drawingoncanvas\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{AAA43FB3-AD93-4B08-BCF5-602012E24D7B}|DrawingOnCanvas\\DrawingOnCanvas.csproj|solutionrelative:drawingoncanvas\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAA43FB3-AD93-4B08-BCF5-602012E24D7B}|DrawingOnCanvas\\DrawingOnCanvas.csproj|d:\\visual_studio_projects\\wpf\\oskarboksz\\drawingoncanvas\\drawingoncanvas\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAA43FB3-AD93-4B08-BCF5-602012E24D7B}|DrawingOnCanvas\\DrawingOnCanvas.csproj|solutionrelative:drawingoncanvas\\square.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAA43FB3-AD93-4B08-BCF5-602012E24D7B}|DrawingOnCanvas\\DrawingOnCanvas.csproj|d:\\visual_studio_projects\\wpf\\oskarboksz\\drawingoncanvas\\drawingoncanvas\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAA43FB3-AD93-4B08-BCF5-602012E24D7B}|DrawingOnCanvas\\DrawingOnCanvas.csproj|solutionrelative:drawingoncanvas\\circle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAA43FB3-AD93-4B08-BCF5-602012E24D7B}|DrawingOnCanvas\\DrawingOnCanvas.csproj|D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\DrawingOnCanvas\\drawingoncanvas\\idraw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAA43FB3-AD93-4B08-BCF5-602012E24D7B}|DrawingOnCanvas\\DrawingOnCanvas.csproj|solutionrelative:drawingoncanvas\\idraw.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAA43FB3-AD93-4B08-BCF5-602012E24D7B}|DrawingOnCanvas\\DrawingOnCanvas.csproj|D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\DrawingOnCanvas\\drawingoncanvas\\icolor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAA43FB3-AD93-4B08-BCF5-602012E24D7B}|DrawingOnCanvas\\DrawingOnCanvas.csproj|solutionrelative:drawingoncanvas\\icolor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Circle.cs",
+              "DocumentMoniker": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\DrawingOnCanvas\\DrawingOnCanvas\\Circle.cs",
+              "RelativeDocumentMoniker": "DrawingOnCanvas\\Circle.cs",
+              "ToolTip": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\DrawingOnCanvas\\DrawingOnCanvas\\Circle.cs",
+              "RelativeToolTip": "DrawingOnCanvas\\Circle.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAgwCEAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T07:04:07.018Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Square.cs",
+              "DocumentMoniker": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\DrawingOnCanvas\\DrawingOnCanvas\\Square.cs",
+              "RelativeDocumentMoniker": "DrawingOnCanvas\\Square.cs",
+              "ToolTip": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\DrawingOnCanvas\\DrawingOnCanvas\\Square.cs",
+              "RelativeToolTip": "DrawingOnCanvas\\Square.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAC4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T09:11:57.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IColor.cs",
+              "DocumentMoniker": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\DrawingOnCanvas\\DrawingOnCanvas\\IColor.cs",
+              "RelativeDocumentMoniker": "DrawingOnCanvas\\IColor.cs",
+              "ToolTip": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\DrawingOnCanvas\\DrawingOnCanvas\\IColor.cs",
+              "RelativeToolTip": "DrawingOnCanvas\\IColor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T09:05:52.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IDraw.cs",
+              "DocumentMoniker": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\DrawingOnCanvas\\DrawingOnCanvas\\IDraw.cs",
+              "RelativeDocumentMoniker": "DrawingOnCanvas\\IDraw.cs",
+              "ToolTip": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\DrawingOnCanvas\\DrawingOnCanvas\\IDraw.cs",
+              "RelativeToolTip": "DrawingOnCanvas\\IDraw.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T09:04:45.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\DrawingOnCanvas\\DrawingOnCanvas\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "DrawingOnCanvas\\MainWindow.xaml",
+              "ToolTip": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\DrawingOnCanvas\\DrawingOnCanvas\\MainWindow.xaml",
+              "RelativeToolTip": "DrawingOnCanvas\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-04T08:57:13.569Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\DrawingOnCanvas\\DrawingOnCanvas\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "DrawingOnCanvas\\MainWindow.xaml.cs",
+              "ToolTip": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\DrawingOnCanvas\\DrawingOnCanvas\\MainWindow.xaml.cs",
+              "RelativeToolTip": "DrawingOnCanvas\\MainWindow.xaml.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAowDkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T08:57:12.893Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

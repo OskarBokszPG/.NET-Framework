@@ -1,0 +1,8 @@
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\IntroductionToTasks\IntroductionToTasks\bin\Debug\IntroductionToTasks.exe.config
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\IntroductionToTasks\IntroductionToTasks\bin\Debug\IntroductionToTasks.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\IntroductionToTasks\IntroductionToTasks\bin\Debug\IntroductionToTasks.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\IntroductionToTasks\IntroductionToTasks\obj\Debug\IntroductionToTasks.csproj.AssemblyReference.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\IntroductionToTasks\IntroductionToTasks\obj\Debug\IntroductionToTasks.csproj.CoreCompileInputs.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\IntroductionToTasks\IntroductionToTasks\obj\Debug\IntroductionToTasks.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\IntroductionToTasks\IntroductionToTasks\obj\Debug\IntroductionToTasks.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\IntroductionToTasks\IntroductionToTasks\obj\Debug\IntroductionToTasks.exe.config

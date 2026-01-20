@@ -1,0 +1,8 @@
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\Delegates\Delegates\bin\Debug\Delegates.exe.config
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\Delegates\Delegates\bin\Debug\Delegates.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\Delegates\Delegates\bin\Debug\Delegates.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\Delegates\Delegates\obj\Debug\Delegates.csproj.AssemblyReference.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\Delegates\Delegates\obj\Debug\Delegates.csproj.CoreCompileInputs.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\Delegates\Delegates\obj\Debug\Delegates.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\Delegates\Delegates\obj\Debug\Delegates.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\Delegates\Delegates\obj\Debug\Delegates.exe.config

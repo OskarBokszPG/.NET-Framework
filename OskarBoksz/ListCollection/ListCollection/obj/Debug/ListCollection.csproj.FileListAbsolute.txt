@@ -1,0 +1,8 @@
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\ListCollection\ListCollection\obj\Debug\ListCollection.csproj.AssemblyReference.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\ListCollection\ListCollection\obj\Debug\ListCollection.csproj.CoreCompileInputs.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\ListCollection\ListCollection\bin\Debug\ListCollection.exe.config
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\ListCollection\ListCollection\bin\Debug\ListCollection.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\ListCollection\ListCollection\bin\Debug\ListCollection.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\ListCollection\ListCollection\obj\Debug\ListCollection.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\ListCollection\ListCollection\obj\Debug\ListCollection.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\ListCollection\ListCollection\obj\Debug\ListCollection.exe.config

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "RibbonMenu", "RibbonMenu\RibbonMenu.csproj", "{F3070BB8-D5A7-4530-930A-A4C82B10CCFC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F3070BB8-D5A7-4530-930A-A4C82B10CCFC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F3070BB8-D5A7-4530-930A-A4C82B10CCFC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F3070BB8-D5A7-4530-930A-A4C82B10CCFC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F3070BB8-D5A7-4530-930A-A4C82B10CCFC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DB9B9479-514D-4B42-ABCE-7B3AEC6AC9D4}
+	EndGlobalSection
+EndGlobal

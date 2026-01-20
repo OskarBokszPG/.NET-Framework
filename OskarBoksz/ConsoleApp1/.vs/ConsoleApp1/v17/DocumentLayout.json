@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F9DF6EF-2919-4049-873C-C767AD369453}|ConsoleApp1\\ConsoleApp1.csproj|d:\\visual_studio_projects\\wpf\\oskarboksz\\consoleapp1\\consoleapp1\\inductionmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F9DF6EF-2919-4049-873C-C767AD369453}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\inductionmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F9DF6EF-2919-4049-873C-C767AD369453}|ConsoleApp1\\ConsoleApp1.csproj|D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\ConsoleApp1\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F9DF6EF-2919-4049-873C-C767AD369453}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F9DF6EF-2919-4049-873C-C767AD369453}|ConsoleApp1\\ConsoleApp1.csproj|d:\\visual_studio_projects\\wpf\\oskarboksz\\consoleapp1\\consoleapp1\\rotatingmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F9DF6EF-2919-4049-873C-C767AD369453}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\rotatingmachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InductionMachine.cs",
+              "DocumentMoniker": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\ConsoleApp1\\ConsoleApp1\\InductionMachine.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\InductionMachine.cs",
+              "ToolTip": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\ConsoleApp1\\ConsoleApp1\\InductionMachine.cs",
+              "RelativeToolTip": "ConsoleApp1\\InductionMachine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-14T07:43:34.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RotatingMachine.cs",
+              "DocumentMoniker": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\ConsoleApp1\\ConsoleApp1\\RotatingMachine.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\RotatingMachine.cs",
+              "ToolTip": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\ConsoleApp1\\ConsoleApp1\\RotatingMachine.cs",
+              "RelativeToolTip": "ConsoleApp1\\RotatingMachine.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAA8wEgAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T08:07:58.843Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "D:\\VISUAL_STUDIO_PROJECTS\\WPF\\OskarBoksz\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAIwAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T08:02:26.563Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

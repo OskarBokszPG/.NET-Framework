@@ -1,0 +1,16 @@
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\WpfApp01\WpfApp01\bin\Debug\WpfApp01.exe.config
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\WpfApp01\WpfApp01\bin\Debug\WpfApp01.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\WpfApp01\WpfApp01\bin\Debug\WpfApp01.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\WpfApp01\WpfApp01\obj\Debug\WpfApp01.csproj.AssemblyReference.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\WpfApp01\WpfApp01\obj\Debug\MainWindow.g.cs
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\WpfApp01\WpfApp01\obj\Debug\App.g.cs
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\WpfApp01\WpfApp01\obj\Debug\WpfApp01_MarkupCompile.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\WpfApp01\WpfApp01\obj\Debug\WpfApp01_MarkupCompile.lref
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\WpfApp01\WpfApp01\obj\Debug\MainWindow.baml
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\WpfApp01\WpfApp01\obj\Debug\WpfApp01.g.resources
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\WpfApp01\WpfApp01\obj\Debug\WpfApp01.Properties.Resources.resources
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\WpfApp01\WpfApp01\obj\Debug\WpfApp01.csproj.GenerateResource.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\WpfApp01\WpfApp01\obj\Debug\WpfApp01.csproj.CoreCompileInputs.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\WpfApp01\WpfApp01\obj\Debug\WpfApp01.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\WpfApp01\WpfApp01\obj\Debug\WpfApp01.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\WpfApp01\WpfApp01\obj\Debug\WpfApp01.exe.config

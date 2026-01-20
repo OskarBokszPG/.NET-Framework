@@ -1,0 +1,33 @@
+﻿<Window x:Class="RibbonMenu.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:RibbonMenu"
+        mc:Ignorable="d"
+        Title="MainWindow - Ribbon" Height="450" Width="800">
+    <Grid>
+        <Ribbon Title="User Ribbon">
+            <RibbonTab Header="Start" Selector.IsSelected="True">
+                <RibbonGroup Header="Clipboard">
+                    <RibbonSplitButton Label="Paste" LargeImageSource="Clipboard.PNG">
+                        <RibbonMenuItem Header="Past specially..."></RibbonMenuItem>
+                        <RibbonMenuItem Header="Default paste..."></RibbonMenuItem>
+                    </RibbonSplitButton>
+                    <RibbonButton Label="Cut" SmallImageSource="Cut.png"></RibbonButton>
+                    <RibbonButton Label="Paste" SmallImageSource="Paste.png"></RibbonButton>
+                    <RibbonButton Label="Format painter" SmallImageSource="Format painter.png"></RibbonButton>
+                </RibbonGroup>
+            </RibbonTab>
+            <RibbonTab Header ="Controls" Selector.IsSelected="True">
+                <RibbonGroup Header="Buttons">
+                    <RibbonButton Label="RibbonButton"></RibbonButton>
+                    <RibbonRadioButton Label="RibbonRadioButton" IsChecked="true"></RibbonRadioButton>
+                    <RibbonToggleButton Label="RibbonToggleButton" IsChecked="true"></RibbonToggleButton>
+                    <RibbonSplitButton Label="RibbonSplitButton"></RibbonSplitButton>
+                    <RibbonCheckBox Label="RibbonCheckBox" IsChecked="true"></RibbonCheckBox>
+                </RibbonGroup>
+            </RibbonTab>
+        </Ribbon>
+    </Grid>
+</Window>

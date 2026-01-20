@@ -1,0 +1,8 @@
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\Vehicles\Vehicles\bin\Debug\Vehicles.exe.config
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\Vehicles\Vehicles\bin\Debug\Vehicles.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\Vehicles\Vehicles\bin\Debug\Vehicles.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\Vehicles\Vehicles\obj\Debug\Vehicles.csproj.AssemblyReference.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\Vehicles\Vehicles\obj\Debug\Vehicles.csproj.CoreCompileInputs.cache
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\Vehicles\Vehicles\obj\Debug\Vehicles.exe
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\Vehicles\Vehicles\obj\Debug\Vehicles.pdb
+D:\VISUAL_STUDIO_PROJECTS\WPF\OskarBoksz\Vehicles\Vehicles\obj\Debug\Vehicles.exe.config
